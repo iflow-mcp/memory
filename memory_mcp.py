@@ -17,9 +17,7 @@ from memory_tools import (
 
 server = FastMCP(name="memory_mcp")
 
-
 load_dotenv()
-
 
 server.add_tool(get_knowledge_graph_size)
 server.add_tool(load_knowledge_graph)
@@ -32,4 +30,4 @@ server.add_tool(search_nodes)
 server.add_tool(open_nodes)
 
 if __name__ == "__main__":
-    server.run()
+    server.run(transport="stdio")
